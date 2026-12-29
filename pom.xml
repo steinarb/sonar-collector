@@ -37,6 +37,13 @@ under the License.
         <derby.version>10.17.1.0</derby.version>
     </properties>
 
+    <repositories>
+        <repository>
+            <id>bang-priv-no</id>
+            <url>https://maven.bang.priv.no/repository/</url>
+        </repository>
+    </repositories>
+
     <modules>
         <module>sonar-collector-webhook</module>
         <module>jacoco-coverage-report</module>
